@@ -210,28 +210,3 @@ Cela confirme que la communication est sécurisée.
 * Communication chiffrée
 * Connexions non sécurisées refusées
 
----
-
- Conclusion
-
-Ce TP a permis de :
-
-* Mettre en place une infrastructure PKI
-* Générer et signer des certificats X.509
-* Configurer un broker MQTT sécurisé
-* Identifier et corriger des problèmes réels (permissions, configuration)
-
----
-
- Compétences acquises
-
-* Utilisation d’OpenSSL
-* Sécurisation MQTT avec TLS
-* Gestion des permissions Linux
-* Diagnostic et résolution d’erreurs système
-
----
-
- Remarque
-
-Les erreurs rencontrées (permissions, chemins, configuration TLS) sont courantes en environnement réel et constituent une part essentielle de l’apprentissage en cybersécurité.
